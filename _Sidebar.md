@@ -1,2 +1,2 @@
 [Home](Home)
-[Generated target](generated-target)
+[Generated target](target)
